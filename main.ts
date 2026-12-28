@@ -1,3 +1,4 @@
+//% block="弾発射管理"
 namespace FireBulletManager {
     
     //% block="$playerSprite から弾 $bulletImage=screen_image_picker を速度(x) $vx で発射"
