@@ -1,6 +1,9 @@
 namespace FireBulletManager {
     
     //% block="$playerSprite から弾 $bulletImage を速度(x) $vx で発射"
+    //% playerSprite.shadow=variables_get
+    //% bulletImage.shadow=screen_image_picker
+    //% vx.defl=80
     export function fireBullet(playerSprite: Sprite, bulletImage: Image, vx: number) {
         let bullet = sprites.create(bulletImage, SpriteKind.Projectile)
         bullet.setPosition(playerSprite.x, playerSprite.y)
